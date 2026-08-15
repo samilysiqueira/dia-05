@@ -1,0 +1,95 @@
+@media (max-width: 800px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+
+    nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+
+    #inicio {
+        flex-direction: column;
+
+        text-align: center;
+    }
+
+
+    .inicio-texto h2 {
+        font-size: 48px;
+    }
+
+
+    .inicio-imagem {
+        width: 100%;
+        max-width: 400px;
+    }
+
+
+    .servicos-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+
+    .card {
+        width: 100%;
+        max-width: 400px;
+    }
+
+
+    #sobre {
+        flex-direction: column;
+    }
+
+
+    .sobre-imagem,
+    .sobre-texto {
+        width: 100%;
+    }
+
+
+    .galeria-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+
+    .depoimentos-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
+
+
+@media (max-width: 500px) {
+
+    section {
+        padding: 60px 5%;
+    }
+
+
+    .inicio-texto h2 {
+        font-size: 40px;
+    }
+
+
+    section h2 {
+        font-size: 32px;
+    }
+
+
+    .galeria-container {
+        grid-template-columns: 1fr;
+    }
+
+
+    .galeria-container img {
+        height: 300px;
+    }
+
+}
